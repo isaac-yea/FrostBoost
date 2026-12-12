@@ -25,10 +25,7 @@ A Windows cleanup and optimization tool with a rain-on-glass interface, built wi
 
 ## Run from source
 
-```
-python -m pip install PySide6 psutil
-python frostboost.py
-```
+
 
 ## Before you use it
 
